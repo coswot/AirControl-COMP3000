@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# AirControl: keep personal data and large model files off GitHub
+data/
+*.csv
+*.task
