@@ -1,0 +1,9 @@
+(.venv) PS C:\Users\sunch\Documents\GitHub\AirControl-COMP3000> python -c "import pandas as pd; df = pd.read_csv('data/landmarks.csv', header=None); print(df.groupby([1, 0]).size())"
+1   0
+s1  fist          1058
+    neutral       1242
+    open_palm     1029
+    point         1042
+    three_down    1279
+dtype: int64
+(.venv) PS C:\Users\sunch\Documents\GitHub\AirControl-COMP3000>

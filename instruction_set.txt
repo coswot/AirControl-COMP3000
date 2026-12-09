@@ -1,0 +1,26 @@
+
+Here are just the commands, in order.
+
+Start:
+
+cd C:\Users\sunch\Documents\GitHub\AirControl-COMP3000
+.venv\Scripts\activate
+
+Run:
+
+python src\01_test_tracking.py
+python src\02_collect.py s2
+
+Check your data:
+
+python -c "import pandas as pd; df = pd.read_csv('data/landmarks.csv', header=None); print(df.groupby([1, 0]).size())"
+
+Close the environment:
+
+deactivate
+
+Only if activation is blocked (run once, then retry the activate line):
+
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+
+Before you shut down, commit and push in GitHub Desktop.
